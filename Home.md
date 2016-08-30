@@ -3,7 +3,9 @@
 What will be covered?
 
 * salt basics
+ * salt topology
  * setting up a master
+ * `salt` vs `salt-call`
  * running `salt-call --local`
  * hooking up a minion
 * orch system
