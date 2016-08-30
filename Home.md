@@ -7,8 +7,7 @@ What will be covered?
  * setting up a master
  * `salt` vs `salt-call`
  * running `salt-call --local`
- * hooking up a minion
-* orch system
-* salt events
 * salt cloud
  * creating a fully automated deployment env with digital ocean
+* orch system
+* salt events
