@@ -4,8 +4,6 @@ What will be covered?
 
 * salt basics
  * salt topology
-   * master
-   * minions
  * setting up a master
  * `salt` vs `salt-call`
  * running `salt-call --local`
